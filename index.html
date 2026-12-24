@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>S’ora Bona, burger e aperitivi a San Gavino Monreale</title>
+<meta name="description" content="Panini, taglieri e aperitivi in via Roma 74 a San Gavino Monreale. Menù con prezzi, orari e prenotazione del tavolo.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#e3c49c">
+<link rel="icon" href="foto/burger.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bree-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="salta" href="#panini">Vai al menù</a>
+<p class="bozza">Bozza non ufficiale preparata da Mockly: non è il sito ufficiale di S’ora Bona</p>
+
+<header class="testa">
+  <a class="testa__logo" href="#inizio"><img src="foto/logo.svg" width="382" height="68" alt="S’ora Bona, burger e aperitivi"></a>
+  <nav class="testa__voci" aria-label="Sezioni">
+    <a href="#panini">Panini</a><a href="#taglieri">Taglieri</a><a href="#bere">Da bere e frittini</a><a href="#serate">Serate</a>
+  </nav>
+  <a class="btn btn--scuro testa__menu" href="#panini">Menù</a>
+  <a class="btn btn--scuro testa__prenota" href="#prenota">Prenota</a>
+  <button class="testa__apri" type="button" aria-haspopup="dialog" aria-label="Apri le sezioni del sito"><img src="foto/burger.svg" width="32" height="34" alt=""></button>
+</header>
+
+<dialog class="pagine" aria-label="Sezioni del sito">
+  <button class="pagine__chiudi" type="button" aria-label="Chiudi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <nav aria-label="Sezioni del sito">
+    <a href="#panini"><img src="foto/panino-sardo-560.webp" width="560" height="700" loading="lazy" alt=""><span>Panini</span></a><a href="#taglieri"><img src="foto/tagliere-mare-560.webp" width="560" height="700" loading="lazy" alt=""><span>Taglieri</span></a><a href="#bere"><img src="foto/spritz-560.webp" width="560" height="700" loading="lazy" alt=""><span>Da bere e frittini</span></a><a href="#serate"><img src="foto/quadro-560.webp" width="560" height="700" loading="lazy" alt=""><span>Serate</span></a><a href="#prenota"><img src="foto/panini-tagliere-560.webp" width="560" height="700" loading="lazy" alt=""><span>Orari e prenotazioni</span></a>
+  </nav>
+  <p><a class="tel" href="tel:+393711097033">371 109 7033</a></p>
+</dialog>
+
+<main>
+  <section class="apertura" id="inizio" aria-labelledby="titolo">
+    <div class="scena">
+      <div class="scena__foto">
+        <img class="scena__panino" src="foto/panino-marchiato-1080.webp" srcset="foto/panino-marchiato-1080.webp 1080w, foto/panino-marchiato-1800.webp 1800w" sizes="100vw" width="1080" height="1080" fetchpriority="high" alt="Un panino di S’ora Bona visto da vicino, con il nome del locale marchiato a fuoco sul pane">
+        <div class="marchio" aria-hidden="true">
+          <img class="marchio__prima" src="foto/pane-prima.webp" width="720" height="370" alt="">
+          <img class="marchio__brace" src="foto/brace.webp" width="1152" height="592" alt="">
+          <div class="ferro">
+            <img src="foto/brace.webp" width="1152" height="592" alt="">
+            <svg viewBox="0 0 720 370">
+              <defs>
+                <linearGradient id="acciaio"><stop offset="0" stop-color="#3b3836"/><stop offset=".3" stop-color="#cfcac3"/><stop offset=".5" stop-color="#8d8780"/><stop offset="1" stop-color="#2b2826"/></linearGradient>
+                <linearGradient id="caldo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d5853"/><stop offset=".7" stop-color="#6b3a26"/><stop offset="1" stop-color="#d9480f"/></linearGradient>
+              </defs>
+              <g fill="none" stroke="url(#caldo)" stroke-width="13" stroke-linecap="round">
+                <path d="M92 232C150 96 262 34 372 28C486 30 590 70 652 142M372 28L236 148M372 28L520 128"/>
+              </g>
+              <path d="M90 222C148 90 262 31 372 25C486 27 590 66 648 132M368 28L233 144M376 28L522 124" fill="none" stroke="#d8d2ca" stroke-opacity=".75" stroke-width="3" stroke-linecap="round"/>
+              <path fill="url(#acciaio)" d="M357 34L340-1500H416L387 34Z"/>
+              <rect x="342" y="12" width="60" height="30" rx="9" fill="url(#acciaio)"/>
+            </svg>
+          </div>
+        </div>
+        <canvas class="fumo" aria-hidden="true"></canvas>
+      </div>
+      <button class="scena__rifai" type="button" aria-label="Marchia di nuovo il panino"></button>
+    </div>
+    <div class="apertura__testo">
+      <h1 id="titolo">Burger e aperitivi a&nbsp;San&nbsp;Gavino Monreale</h1>
+      <p class="stato" data-stato><span>Aperti dalle 18:30 alle 23:00, martedì chiuso</span></p>
+      <p class="azioni"><a class="btn btn--fuoco" href="#panini">Guarda il menù</a><a class="btn btn--filo" href="#prenota">Prenota un tavolo</a></p>
+    </div>
+  </section>
+
+  <section class="cap" id="panini" aria-labelledby="t-panini">
+    <h2 class="brucia" id="t-panini">Panini</h2>
+    <p class="sotto">Il ferro che marchia il pane è fatto a mano, in acciaio inox.</p>
+      <ul class="foto" role="list">
+        <li><img src="foto/panino-sardo-960.webp" srcset="foto/panino-sardo-560.webp 560w, foto/panino-sardo-960.webp 960w" sizes="(min-width: 700px) 32vw, 78vw" width="960" height="1200" loading="lazy" decoding="async" alt="Panino Sardo con hamburger, guanciale e pecorino"></li>
+        <li><img src="foto/panini-tagliere-960.webp" srcset="foto/panini-tagliere-560.webp 560w, foto/panini-tagliere-960.webp 960w" sizes="(min-width: 700px) 32vw, 78vw" width="960" height="1200" loading="lazy" decoding="async" alt="Tagliere di panini piccoli con ripieni diversi, su pane carasau e rucola"></li>
+        <li><img src="foto/panino-marchiato-intero-840.webp" srcset="foto/panino-marchiato-intero-560.webp 560w, foto/panino-marchiato-intero-840.webp 840w" sizes="(min-width: 700px) 32vw, 78vw" width="840" height="1050" loading="lazy" decoding="async" alt="Panino con uovo e formaggio fuso, marchiato S’ora Bona sul pane"></li>
+      </ul>
+    <h3>Originali S’ora Bona</h3>
+      <ul class="voci" role="list">
+        <li><p class="nome"><strong>Su Bonu</strong> <span class="prezzo">8,00&nbsp;€</span></p><p class="cosa">Pane artigianale, hamburger, bacon, cheddar, cipolle, lattuga, pomodoro, salsa burger</p><p class="all">Allergeni 1, 3, 7, 10</p></li>
+        <li><p class="nome"><strong>Gullosu</strong> <span class="prezzo">8,00&nbsp;€</span></p><p class="cosa">Pane artigianale, hamburger, rucola, bacon, stracciatella, granella di pistacchi, maionese</p><p class="all">Allergeni 1, 3, 8</p></li>
+        <li><p class="nome"><strong>S’imperadori</strong> <span class="prezzo">8,50&nbsp;€</span></p><p class="cosa">Pane artigianale, hamburger, pomodoro, cipolle caramellate, porchetta, cheddar, salsa rosa</p><p class="all">Allergeni 1, 3, 7</p></li>
+        <li><p class="nome"><strong>Sardo</strong> <span class="prezzo">8,50&nbsp;€</span></p><p class="cosa">Pane artigianale, hamburger, guanciale, pomodoro, cipolle bianche, pecorino, maionese al pepe nero</p><p class="all">Allergeni 1, 3</p></li>
+        <li><p class="nome"><strong>Balente</strong> <span class="prezzo">8,50&nbsp;€</span></p><p class="cosa">Pane artigianale, hamburger, patate al forno, bacon, cipolle croccanti, pesto, fonduta di formaggio</p><p class="all">Allergeni 1, 7</p></li>
+        <li><p class="nome"><strong>Do Du</strong> <span class="prezzo">9,00&nbsp;€</span></p><p class="cosa">Pane artigianale, hamburger, salsa rosa, uovo, patatine fritte*, bacon, mozzarella</p><p class="all">Allergeni 1, 3, 7</p></li>
+        <li><p class="nome"><strong>Alisi</strong> <span class="prezzo">9,00&nbsp;€</span></p><p class="cosa">Pane ciabatta*, filetto di pollo, cipolle, pomodoro, lattuga, mozzarella, patatine fritte*, salsa BBQ, salsa boscaiola</p><p class="all">Allergeni 1, 3, 7, 10</p></li>
+        <li><p class="nome"><strong>Su Biancu</strong> <span class="prezzo">8,00&nbsp;€</span></p><p class="cosa">Pane ciabatta*, filetto di pollo, rucola, grana, pomodoro, melanzane, salsa ranch</p><p class="all">Allergeni 1, 7</p></li>
+        <li><p class="nome"><strong>Rancheri</strong> <span class="prezzo">8,50&nbsp;€</span></p><p class="cosa">Pane artigianale, filetto di pollo, patate al forno, cipolle bianche, cheddar, salsa ranch</p><p class="all">Allergeni 1, 3, 7</p></li>
+      </ul>
+    <h3>Classici</h3>
+      <ul class="voci" role="list">
+        <li><p class="nome"><strong>Hamburger</strong> <span class="prezzo">6,00&nbsp;€</span></p><p class="cosa">Pane artigianale, hamburger, lattuga, pomodoro, ketchup, maionese</p><p class="all">Allergeni 1, 3</p></li>
+        <li><p class="nome"><strong>Cheese Burger</strong> <span class="prezzo">7,00&nbsp;€</span></p><p class="cosa">Pane artigianale, hamburger, lattuga, pomodoro, ketchup, maionese, mozzarella</p><p class="all">Allergeni 1, 3, 7</p></li>
+        <li><p class="nome"><strong>Cheese King</strong> <span class="prezzo">10,00&nbsp;€</span></p><p class="cosa">Pane artigianale, doppio hamburger, lattuga, pomodoro, ketchup, maionese, mozzarella, bacon, cheddar</p><p class="all">Allergeni 1, 7</p></li>
+        <li><p class="nome"><strong>Pollo Burger</strong> <span class="prezzo">6,00&nbsp;€</span></p><p class="cosa">Pane artigianale, filetto di pollo, lattuga, pomodoro, salsa burger</p><p class="all">Allergeni 1, 3</p></li>
+        <li><p class="nome"><strong>Ortolano</strong> <span class="prezzo">7,00&nbsp;€</span></p><p class="cosa">Pane ciabatta*, verdure al forno, rucola, cipolle, salsa boscaiola</p><p class="all">Allergeni 1, 3</p></li>
+      </ul>
+  </section>
+
+  <section class="cap" id="taglieri" aria-labelledby="t-taglieri">
+    <h2 class="brucia" id="t-taglieri">Taglieri</h2>
+    <p class="sotto">La composizione può cambiare da un giorno all’altro.</p>
+      <ul class="foto" role="list">
+        <li><img src="foto/tagliere-lungo-845.webp" srcset="foto/tagliere-lungo-560.webp 560w, foto/tagliere-lungo-845.webp 845w" sizes="(min-width: 700px) 32vw, 78vw" width="845" height="1056" loading="lazy" decoding="async" alt="Tagliere lungo visto dall’alto con salumi, formaggi, focacce, olive e crostini"></li>
+        <li><img src="foto/tagliere-mare-960.webp" srcset="foto/tagliere-mare-560.webp 560w, foto/tagliere-mare-960.webp 960w" sizes="(min-width: 700px) 32vw, 78vw" width="960" height="1200" loading="lazy" decoding="async" alt="Tagliere di mare con fritto misto, gamberi, crostini e burrata con acciughe"></li>
+        <li><img src="foto/tagliere-fritti-768.webp" srcset="foto/tagliere-fritti-560.webp 560w, foto/tagliere-fritti-768.webp 768w" sizes="(min-width: 700px) 32vw, 78vw" width="768" height="960" loading="lazy" decoding="async" alt="Tagliere con fritti, culurgiones, bruschette, rotolini e salumi"></li>
+      </ul>
+      <ul class="voci" role="list">
+        <li><p class="nome"><strong>Piccolo <span class="quanti">1 o 2 persone</span></strong> <span class="prezzo">10,00&nbsp;€</span></p><p class="cosa">Salumi e formaggi selezionati, marmellate, focaccia artigianale, patate</p><p class="all">Allergeni 1, 3, 7, 10</p></li>
+        <li><p class="nome"><strong>Medio <span class="quanti">3 persone</span></strong> <span class="prezzo">20,00&nbsp;€</span></p><p class="cosa">Salumi e formaggi selezionati, marmellate, olive, focaccia artigianale, verdure in pastella, patate, mix di crostini</p><p class="all">Allergeni 1, 3, 7, 10</p></li>
+        <li><p class="nome"><strong>Grande <span class="quanti">5 persone</span></strong> <span class="prezzo">35,00&nbsp;€</span></p><p class="cosa">Salumi e formaggi selezionati, marmellate, culurgiones fritti, olive, peperoncini ripieni, cipolle borettane, focaccia, mix di frittini</p><p class="all">Allergeni 1, 3, 7, 10</p></li>
+        <li><p class="nome"><strong>S’ora Bona <span class="quanti">7 persone</span></strong> <span class="prezzo">45,00&nbsp;€</span></p><p class="cosa">Salumi e formaggi selezionati, marmellate, pani indorau, pane carasau con stracciatella e acciughe, focaccia con gorgonzola, pere e noci, gnocco fritto, crostini con pomodorini e bottarga, mozzarelline di bufala</p><p class="all">Allergeni 1, 3, 7, 10, 14</p></li>
+        <li><p class="nome"><strong>Di mare <span class="quanti">2 persone</span></strong> <span class="prezzo">26,00&nbsp;€</span></p><p class="cosa">Fritto misto, cozze gratinate, gamberi alla griglia, burrata con acciughe, crostini con crema di bottarga</p><p class="all">Allergeni 1, 2, 3, 4, 14</p></li>
+        <li><p class="nome"><strong>Vegetariano <span class="quanti">2 persone</span></strong> <span class="prezzo">12,00&nbsp;€</span></p><p class="cosa">Verdure al forno, formaggi con marmellate, crostini vegetariani</p><p class="all">Allergeni 1, 3, 7, 9</p></li>
+        <li><p class="nome"><strong>Di frutta <span class="quanti">1 o 2 persone</span></strong> <span class="prezzo">8,00&nbsp;€</span></p><p class="cosa">Frutta mista di stagione</p><p class="all">Allergeni 8</p></li>
+      </ul>
+  </section>
+
+  <section class="cap" id="bere" aria-labelledby="t-bere">
+    <h2 class="brucia" id="t-bere">Da bere e frittini</h2>
+    <p class="sotto">Tocca una voce per aprirla.</p>
+      <ul class="foto" role="list">
+        <li><img src="foto/alzata-717.webp" srcset="foto/alzata-560.webp 560w, foto/alzata-717.webp 717w" sizes="(min-width: 700px) 32vw, 78vw" width="717" height="896" loading="lazy" decoding="async" alt="Alzata a due piani con bruschette, spiedini e salumi, accanto patatine e salse"></li>
+        <li><img src="foto/spritz-960.webp" srcset="foto/spritz-560.webp 560w, foto/spritz-960.webp 960w" sizes="(min-width: 700px) 32vw, 78vw" width="960" height="1200" loading="lazy" decoding="async" alt="Calice di spritz con arancia accanto a una bottiglia di Ape Rau"></li>
+        <li><img src="foto/culurgiones-960.webp" srcset="foto/culurgiones-560.webp 560w, foto/culurgiones-960.webp 960w" sizes="(min-width: 700px) 32vw, 78vw" width="960" height="1200" loading="lazy" decoding="async" alt="Culurgiones con cheddar fuso e bacon"></li>
+      </ul>
+    <div class="apri">
+      <details open>
+        <summary><h3>Spritz e aperitivi</h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></summary>
+      <ul class="voci voci--corte" role="list">
+        <li><p class="nome"><strong>Aperol Spritz</strong> <span class="prezzo">6,50&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Campari Spritz</strong> <span class="prezzo">6,50&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Hugo Spritz</strong> <span class="prezzo">6,50&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Aperau Spritz</strong> <span class="prezzo">6,50&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Venturo Spritz</strong> <span class="prezzo">6,50&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Sarti Spritz</strong> <span class="prezzo">7,00&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Aperol Soda</strong> <span class="prezzo">4,00&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Gin Tonic</strong> <span class="prezzo">7,00&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Gin speciali</strong> <span class="prezzo">9,00&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Mojito</strong> <span class="prezzo">7,00&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Prosecco</strong> <span class="prezzo">4,00&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Campari</strong> <span class="prezzo">3,50&nbsp;€</span></p></li>
+      </ul>
+      </details>
+      <details>
+        <summary><h3>Birre</h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></summary>
+      <ul class="voci voci--corte" role="list">
+        <li><p class="nome"><strong>Alla spina, 20 cl</strong> <span class="prezzo">2,50&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Alla spina, 40 cl</strong> <span class="prezzo">4,00&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Heineken, 33 cl</strong> <span class="prezzo">3,00&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Heineken 0.0, 33 cl</strong> <span class="prezzo">3,50&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Corona, 33 cl</strong> <span class="prezzo">4,50&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Senza glutine, 33 cl</strong> <span class="prezzo">3,50&nbsp;€</span></p></li>
+      </ul>
+      </details>
+      <details>
+        <summary><h3>Frittini</h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></summary>
+      <ul class="voci voci--corte" role="list">
+        <li><p class="nome"><strong>Patatine fritte*</strong> <span class="prezzo">3,00&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Patatine* bacon e cheddar</strong> <span class="prezzo">4,50&nbsp;€</span></p><p class="all">Allergeni 7</p></li>
+        <li><p class="nome"><strong>Nuggets di pollo*, 8 pezzi</strong> <span class="prezzo">5,00&nbsp;€</span></p><p class="all">Allergeni 1</p></li>
+        <li><p class="nome"><strong>Anelli di cipolla*, 8 pezzi</strong> <span class="prezzo">5,00&nbsp;€</span></p><p class="all">Allergeni 1, 7</p></li>
+        <li><p class="nome"><strong>Culurgiones fritti, 5 pezzi</strong> <span class="prezzo">4,50&nbsp;€</span></p><p class="all">Allergeni 1, 3, 7</p></li>
+        <li><p class="nome"><strong>Pani indorau, 3 pezzi</strong> <span class="prezzo">5,00&nbsp;€</span></p><p class="all">Allergeni 1, 3, 7</p></li>
+        <li><p class="nome"><strong>Gnocco fritto, 6 pezzi</strong> <span class="prezzo">8,00&nbsp;€</span></p><p class="cosa">Con selezione di salumi o formaggi</p><p class="all">Allergeni 1, 3, 8</p></li>
+        <li><p class="nome"><strong>Mix di frittini, 2 persone</strong> <span class="prezzo">12,00&nbsp;€</span></p><p class="all">Allergeni 1, 8</p></li>
+        <li><p class="nome"><strong>Aggiunta di salse, l’una</strong> <span class="prezzo">0,20&nbsp;€</span></p></li>
+      </ul>
+      </details>
+      <details>
+        <summary><h3>Dolci</h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></summary>
+      <ul class="voci voci--corte" role="list">
+        <li><p class="nome"><strong>Ravioli dolci</strong> <span class="prezzo">5,00&nbsp;€</span></p><p class="all">Allergeni 1, 3, 7</p></li>
+        <li><p class="nome"><strong>Tartufo</strong> <span class="prezzo">5,00&nbsp;€</span></p><p class="cosa">Cioccolato, cioccolato bianco o amaretto</p><p class="all">Allergeni 1, 3, 7</p></li>
+        <li><p class="nome"><strong>Semifreddo</strong> <span class="prezzo">6,00&nbsp;€</span></p><p class="all">Allergeni 1, 3, 7</p></li>
+        <li><p class="nome"><strong>Tris di cheese cake</strong> <span class="prezzo">6,00&nbsp;€</span></p><p class="all">Allergeni 1, 3, 7</p></li>
+      </ul>
+      </details>
+      <details>
+        <summary><h3>Bibite</h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></summary>
+      <ul class="voci voci--corte" role="list">
+        <li><p class="nome"><strong>Coca-Cola, Coca Zero, Fanta, Sprite</strong> <span class="prezzo">2,50&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Tè al limone o alla pesca</strong> <span class="prezzo">2,50&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Acqua naturale, 50 cl</strong> <span class="prezzo">1,00&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Acqua naturale, 1 litro</strong> <span class="prezzo">2,00&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Acqua frizzante, 50 cl</strong> <span class="prezzo">1,00&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Tonica</strong> <span class="prezzo">3,00&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Crodino</strong> <span class="prezzo">3,00&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Bitter</strong> <span class="prezzo">3,00&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Cocktail San Pellegrino</strong> <span class="prezzo">3,00&nbsp;€</span></p></li>
+      </ul>
+      </details>
+      <details>
+        <summary><h3>Caffè e amari</h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></summary>
+      <ul class="voci voci--corte" role="list">
+        <li><p class="nome"><strong>Caffè</strong> <span class="prezzo">1,20&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Decaffeinato</strong> <span class="prezzo">1,30&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Mirto</strong> <span class="prezzo">3,00&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Limoncino</strong> <span class="prezzo">3,00&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Amaro del Capo</strong> <span class="prezzo">3,50&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Montenegro</strong> <span class="prezzo">3,50&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Jägermeister</strong> <span class="prezzo">3,50&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Frangelico</strong> <span class="prezzo">3,50&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Liquirizia</strong> <span class="prezzo">3,50&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Bomba Carta</strong> <span class="prezzo">4,00&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Nanumoru al luppolo</strong> <span class="prezzo">5,50&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Grappa Barrique 903</strong> <span class="prezzo">6,00&nbsp;€</span></p></li>
+        <li><p class="nome"><strong>Presidential Porto, calice</strong> <span class="prezzo">6,00&nbsp;€</span></p></li>
+      </ul>
+      </details>
+      <details>
+        <summary><h3>Allergeni</h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></summary>
+      <ol class="allergeni"><li>Cereali contenenti glutine</li><li>Crostacei</li><li>Uova</li><li>Pesce</li><li>Arachidi</li><li>Soia</li><li>Latte</li><li>Frutta a guscio</li><li>Sedano</li><li>Senape</li><li>Semi di sesamo</li><li>Solfiti</li><li>Lupini</li><li>Molluschi</li></ol><p class="cosa">Se hai un’allergia o un’intolleranza, dillo sempre al personale prima di ordinare.</p>
+      </details>
+    </div>
+    <p class="nota">Coperto 1,50&nbsp;€. I piatti con * usano un prodotto surgelato. Prezzi letti sul menù del locale il 23 dicembre 2026.</p>
+  </section>
+
+  <section class="cap" id="serate" aria-labelledby="t-serate">
+    <h2 class="brucia" id="t-serate">Serate</h2>
+    <p class="sotto">Le prossime date escono sui nostri social.</p>
+    <ul class="serate" role="list">
+      <li><img src="foto/panino-cheddar-960.webp" srcset="foto/panino-cheddar-560.webp 560w, foto/panino-cheddar-960.webp 960w" sizes="(min-width: 700px) 32vw, 94vw" width="960" height="1200" loading="lazy" decoding="async" alt="Panino al sesamo con cheddar fuso, verdure e patatine fritte"><h3>Burger e birra</h3><p class="quando">Ogni domenica, 14,90&nbsp;€ a persona</p><p>Un burger, patatine fritte e birra alla spina da 40&nbsp;cl, coperto incluso. Scegli tra Hamburger, Ortolano, Pollo Burger, Su Bonu, S’imperadori e Gullosu.</p></li>
+      <li><img src="foto/quadro-960.webp" srcset="foto/quadro-560.webp 560w, foto/quadro-960.webp 960w" sizes="(min-width: 700px) 32vw, 94vw" width="960" height="1200" loading="lazy" decoding="async" alt="Il quadro del locale, una donna che beve un aperitivo, sotto il logo S’ora Bona"><h3>Affareddusu</h3><p class="quando">Il venerdì, quando è in programma</p><p>Gioco a squadre dal vivo con Alberto Ibba. Fino a 8 persone per squadra e 5 squadre a serata: il tavolo va prenotato.</p></li>
+      <li><img src="foto/tagliere-sora-bona-960.webp" srcset="foto/tagliere-sora-bona-560.webp 560w, foto/tagliere-sora-bona-960.webp 960w" sizes="(min-width: 700px) 32vw, 94vw" width="960" height="1200" loading="lazy" decoding="async" alt="Un grande tagliere con salumi, focacce, olive e anguria"><h3>Feste e aziende</h3><p class="quando">Su prenotazione</p><p>Apericene di laurea, di compleanno e aziendali. Anche pranzi e cene aziendali.</p></li>
+    </ul>
+    <p class="azioni azioni--sotto"><a class="btn btn--filo" href="https://www.instagram.com/s_ora_bona_burger_e_aperitivi/" rel="noopener">Instagram</a><a class="btn btn--filo" href="https://www.facebook.com/Sorabonaburgereaperitivi/" rel="noopener">Facebook</a></p>
+  </section>
+
+  <section class="cap" id="prenota" aria-labelledby="t-prenota">
+    <h2 class="brucia" id="t-prenota">Orari e prenotazioni</h2>
+    <p class="ore"><span>18:30</span><i aria-hidden="true"></i><span class="vh"> alle </span><span>23:00</span></p>
+    <p class="giorni">Tutti i giorni, martedì chiuso</p>
+    <p class="stato" data-stato></p>
+
+    <form class="tavolo" hidden>
+      <div><label for="f-giorno">Giorno</label><select id="f-giorno" name="giorno"></select></div>
+      <div><label for="f-ora">Ora</label><select id="f-ora" name="ora"></select></div>
+      <div><label for="f-persone">Persone</label><select id="f-persone" name="persone"></select></div>
+      <button class="btn btn--fuoco" type="submit">Scrivi su WhatsApp</button>
+      <p>Si apre WhatsApp con il messaggio pronto. Il tavolo è prenotato quando il locale ti risponde.</p>
+    </form>
+
+    <p class="azioni"><a class="btn btn--scuro" href="tel:+393711097033">Chiama 371 109 7033</a><noscript><a class="btn btn--fuoco" href="https://wa.me/393711097033?text=Ciao%2C%20vorrei%20prenotare%20un%20tavolo.">Scrivi su WhatsApp</a></noscript><a class="btn btn--filo" href="https://www.google.com/maps/search/?api=1&amp;query=S%27ora+Bona+burger+e+aperitivi+Via+Roma+74+San+Gavino+Monreale" rel="noopener">Come arrivare</a></p>
+    <address>Via Roma 74, San Gavino Monreale</address>
+    <p class="cosa">Servizio al tavolo e da asporto.</p>
+  </section>
+</main>
+
+<footer class="piede">
+  <img src="foto/logo.svg" width="382" height="68" alt="" loading="lazy">
+  <p><a href="https://www.instagram.com/s_ora_bona_burger_e_aperitivi/" rel="noopener">Instagram</a><a href="https://www.facebook.com/Sorabonaburgereaperitivi/" rel="noopener">Facebook</a></p>
+  <p class="cosa">Bozza non ufficiale preparata da Mockly</p>
+</footer>
+<script src="script.js" defer onerror="document.documentElement.classList.remove('js')"></script>
+</body>
+</html>
