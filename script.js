@@ -42,24 +42,26 @@
   const voce = (sel, v, t) => sel.add(new Option(t, v));
   const { data: oggi, min } = adesso();
   const mese = new Intl.DateTimeFormat('it-IT', { timeZone: 'UTC', day: 'numeric', month: 'long' });
+  voce(f.giorno, '', 'Scegli');
   for (let i = 0; i < 22; i++) {
     const d = new Date(oggi.getTime() + i * 864e5), g = d.getUTCDay();
     if (g === RIPOSO || (i === 0 && min >= 22 * 60)) continue;
     const t = GIORNI[g] + ' ' + mese.format(d);
     voce(f.giorno, t, i === 0 ? 'oggi, ' + t : i === 1 ? 'domani, ' + t : t);
   }
-  const eOggi = f.giorno.options[0].text.startsWith('oggi');
+  const eOggi = f.giorno.options[1].text.startsWith('oggi');
   const orari = () => {
-    const prima = f.ora.value || '20:30', da = eOggi && f.giorno.selectedIndex === 0 ? min : 0;
+    const prima = f.ora.value, da = eOggi && f.giorno.selectedIndex === 1 ? min : 0;
     f.ora.length = 0;
+    voce(f.ora, '', 'Scegli');
     for (let m = APRE; m <= 22 * 60; m += 30) if (m > da) { const t = Math.floor(m / 60) + ':' + String(m % 60).padStart(2, '0'); voce(f.ora, t, t); }
     if ([...f.ora.options].some(o => o.value === prima)) f.ora.value = prima;
   };
   orari();
   f.giorno.addEventListener('change', orari);
+  voce(f.persone, '', 'Scegli');
   for (let n = 1; n <= 12; n++) voce(f.persone, n, n);
   voce(f.persone, 'più di 12', 'più di 12');
-  f.persone.value = '2';
   f.hidden = false;
   f.addEventListener('submit', e => {
     e.preventDefault();
